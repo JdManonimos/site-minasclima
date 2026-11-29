@@ -73,7 +73,7 @@ svg { display: block; width: 1.3rem; height: 1.3rem; fill: none; stroke: current
 .atalhos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .55rem; }
 .atalhos > :is(a,button) { display: flex; min-height: 3.25rem; align-items: center; justify-content: center; gap: .55rem; border: 1px solid var(--line); border-radius: .62rem; padding: .45rem; background: var(--surface); color: var(--ink); text-decoration: none; cursor: pointer; text-align: center; font-weight: 650; line-height: 1.2; }
 .atalhos > :is(a,button):hover { background: #1b3040; border-color: #67958f; }
-.atalhos svg, .contato-social svg { color: var(--accent); }
+.atalhos svg { color: var(--accent); }
 
 .secao { padding-block: clamp(1.55rem, 3.5vw, 2.5rem); border-top: 1px solid var(--line); }
 .titulo-secao { margin-bottom: 1rem; }
@@ -113,7 +113,7 @@ svg { display: block; width: 1.3rem; height: 1.3rem; fill: none; stroke: current
 }
 .contato address { font-style: normal; }
 .contato p, .contato address, .rodape { color: var(--muted); }
-.contato-social, .contato-mapa, .rodape a { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.75rem; }
+.contato-mapa, .rodape a { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.75rem; }
 .rodape { border-top: 1px solid var(--line); padding-block: .5rem calc(4.75rem + env(safe-area-inset-bottom, 0px)); font-size: .875rem; }
 .rodape p { margin: 0; }
 
@@ -181,3 +181,9 @@ html:has(#calculadora[open]) .whatsapp-fixo { visibility: hidden; }
   .whatsapp-fixo span { display: none; }
 }
 .servicos-equipamentos { color: var(--muted); }
+
+.rodape-social { display: flex; align-items: center; flex-wrap: wrap; gap: .1rem .85rem; }
+.rodape-social strong { color: var(--ink); }
+.rodape-social ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .25rem .9rem; }
+.rodape-social svg { color: var(--accent); }
+.rodape-social a { text-underline-offset: .2em; }
